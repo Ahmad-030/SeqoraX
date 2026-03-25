@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/layout_activity_game_over.xml.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/layout/activity_game_over.xml"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/layout_activity_menu.xml.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/layout/activity_menu.xml"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/layout_activity_history.xml.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/layout/activity_history.xml"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/layout_activity_splash.xml.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/layout_activity_tips.xml.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/layout/activity_tips.xml"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/layout_activity_about.xml.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/layout/activity_about.xml"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/layout_activity_game.xml.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/layout/activity_game.xml"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "io.kodular.latatuni6.CARDS.app-release-32:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "io.kodular.latatuni6.CARDS.app-main-33:/mipmap-xxhdpi/ic_launcher_round.webp"
+    }
+]
